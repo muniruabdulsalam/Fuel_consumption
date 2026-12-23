@@ -1,4 +1,3 @@
-%%writefile README.md
 # CO2 Emissions Prediction using Linear Regression
 
 This repository contains a machine learning project that predicts CO2 emissions of vehicles based on their engine size and fuel consumption. The model is built using Python, Scikit-Learn, and standard data science libraries.
